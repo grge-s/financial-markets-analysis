@@ -1,0 +1,32 @@
+# Master Analysis Dataset Summary
+Generated: 2025-11-03 15:40:36
+Date Range: 2020-01-01 to 2025-12-31
+
+## Long Format Dataset
+- File: Data_Long_Format/Master_Dataset_Long_Format.csv
+- Shape: 4,395 rows × 24 columns
+- Stocks: 3 (AAPL, GOOGL, NVDA)
+- Daily records per stock: 1465 avg
+- Earnings events: 70
+- Quarterly financials: 51
+
+## Wide Format Dataset
+- File: Data_Wide_Format/Master_Dataset_Wide_Format.csv
+- Shape: 1,465 rows × 26 columns
+- One row per trading day
+- All 3 stocks as separate columns
+
+## Separate Files (Data_Separate_Files/)
+- Stock_Prices_2020_2025.csv
+- Earnings_2020_2025.csv
+- Quarterly_Financials_2020_2025.csv
+- Fed_Funds_Rate_2020_2025.csv
+- CPI_2020_2025.csv
+- PCE_2020_2025.csv
+- Core_PCE_2020_2025.csv
+- Yield_Curve_2020_2025.csv
+- Unemployment_Rate_2020_2025.csv
+- Fed_Balance_Sheet_2020_2025.csv
+- QE_QT_Events_2020_2025.csv
+- FOMC_Meetings_2020_2025.csv
+

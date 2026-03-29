@@ -1,0 +1,30 @@
+# IMPORTANT: Never commit API keys or credentials
+.env
+.env.*
+secrets.py
+config_private.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+*.egg-info/
+
+# Large data files (regenerate with collection scripts)
+# Uncomment if you prefer not to track CSVs in git:
+# *.csv
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude settings
+.claude/
